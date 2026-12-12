@@ -38,20 +38,29 @@ The agent interacts with the Flappy Bird environment using the following process
 
 ## Project Structure
 ```text
-FlappyBird-Reinforcement-Learning/
+
+DQN_flappy/
+│
+├── .gitignore
+├── README.md
+├── requirements.txt
+│
+├── agent.py
+├── dqn.py
+├── experience_replay.py
+├── game_flappy_bird.py
 │
 ├── config/
 │   └── parameters.yaml
 │
-├── agent/
-│   └── agent.py
-│
 ├── models/
+│   └── flappybirdv0.pt
 │
-├── train.py
-├── play.py
-├── requirements.txt
-└── README.md
+├── logs/
+│   └── flappybirdv0.log
+│
+└── .venv312/              # Local environment (not uploaded)
+
 ```
 
 *Update this structure according to your actual project files.*
