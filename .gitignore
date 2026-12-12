@@ -1,0 +1,42 @@
+# Virtual Environments
+.venv312/
+env/
+*.pyc
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables / Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE / Editor
+.idea/
+
+# Dataset Files
+data/
+datasets/
+*.parquet
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
